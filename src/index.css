@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply antialiased;
+  }
+}
+
+@layer components {
+  .sidebar-icon {
+    @apply relative flex items-center justify-center h-12 w-12 mx-auto rounded-xl 
+           text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-white
+           hover:bg-gray-100 dark:hover:bg-gray-700 transition-all duration-300;
+  }
+  
+  .card {
+    @apply bg-white dark:bg-gray-800 rounded-xl shadow-md p-6 
+           border border-gray-200 dark:border-gray-700;
+  }
+}
